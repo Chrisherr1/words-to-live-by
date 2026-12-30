@@ -27,7 +27,7 @@ George Bernard Shaw
 * Don't be like them.. having direction is uncommon, being intentional is uncommon...
 * If you already know your path, you're already ahead...
 ## What you see daily shapes you..
-* Your brain replaces what it sees everyday, make sure it replays things that you love and makes you want to strive for more. 
+* Your brain replays what it sees everyday, make sure it replays things that you love and makes you want to strive for more. 
 ## Protect your sleep..
 * Nothing else works when this is broken 🥺💔
 * Protect your sleep like it's the foundation of your whole life, because it is 💕
