@@ -39,6 +39,7 @@ The universe doesn't allow perfection.
 
 Stephen Hawking
 ```
-So be kind to yourself..
-	With Love, 
-		Christian Herrera (2026)
+So be kind to yourself..<br>
+	With Love, <br>
+		Christian Herrera (Dec 29th 2026)<br>
+			PS: Happy New years! Cheers to a great 2027
