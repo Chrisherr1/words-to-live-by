@@ -9,17 +9,19 @@ George Bernard Shaw
 >Yes I use emojis.
 
 ## Keep quiet more frequently. 
- * You'll often gain more knowledge when you stop trying to win discussions that were insignificant from the start.
- * Silence preserves your energy and prevents you from encountering unnecessary issues.
+ * You'll often gain more knowledge when you stop trying to win discussions that were insignificant from the start
+ * Silence preserves your energy and lets you redirect it to understanding the person..
 ## When someone has better ideas, collaborate with them.
  * Progress stems from closeness not competition.
- * By competing with those who can teach you, you hinder your own progress.
+ * By competing with those who can teach you, you hinder your own progress. 
+ * Let your curiosity take control, don't let your pride get in your the way. 
 ## The family you create as an adult will influence your future more than you were born into.
   * Surround yourself with those who help you feel grounded, supported understood and capable.
+  * Do be careful some will only tell you what you want to hear, you want your family to challenge you.
 ## Many individuals adhere to rules without truly grasping them.
   * Liberate yourself from this habit.
-  * Embrace independent thinking.
-  * Construct a life that resonates with you rather than the one that just pleases others.
+  * Question why you believe in it, it will be easier to convince yourself why it's important afterwards..
+  * By doing this it will be easier to choose why you believe in something..
 ## Many people go through life aimlessly.
 * They wake up, follow their routines, and wish for life to sort itself out.
 * Don't be like them.. having direction is uncommon, being intentional is uncommon...
@@ -42,4 +44,4 @@ Stephen Hawking
 So be kind to yourself..<br>
 	With Love, <br>
 		Christian Herrera (Dec 29th 2026)<br>
-			PS: Happy New years! Cheers to a great 2027
+			PS: Happy New years! Cheers to a great 2027! I know you'll do great..♥️
