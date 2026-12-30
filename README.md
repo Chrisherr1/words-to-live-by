@@ -1,4 +1,5 @@
->Play while reading: https://www.youtube.com/watch?v=QudepzlitHY
+>Play while reading: 
+>[![Video title](https://img.youtube.com/vi/QudepzlitHY/hqdefault.jpg)](https://www.youtube.com/watch?v=QudepzlitHY)
 
 ```
 A life spent making mistakes is not only more honorable, but more useful than a life spent doing nothing.
@@ -30,3 +31,14 @@ George Bernard Shaw
 * Protect your sleep like it's the foundation of your whole life, because it is 💕
 ## Your Environment decides who you become..
 *  Fill it with people who makes you think deeper, act wiser, and live better..
+
+And Remember...
+
+```
+The universe doesn't allow perfection.
+
+Stephen Hawking
+```
+So be kind to yourself..
+	With Love, 
+		Christian Herrera (2026)
