@@ -6,7 +6,6 @@ A life spent making mistakes is not only more honorable, but more useful than a 
 
 George Bernard Shaw
 ```
->Yes I use emojis.
 
 ## Keep quiet more frequently. 
  * You'll often gain more knowledge when you stop trying to win discussions that were insignificant from the start..
@@ -30,8 +29,8 @@ George Bernard Shaw
 ## What you see daily shapes you..
 * Your brain replays what it sees everyday, make sure it replays things that you love and makes you want to strive for more. 
 ## Protect your sleep..
-* Nothing else works when this is broken 🥺💔
-* Protect your sleep like it's the foundation of your whole life, because it is 💕
+* Nothing else works when this is broken 
+* Protect your sleep like it's the foundation of your whole life, because it is 
 ## Your Environment decides who you become..
 *  Fill it with people who makes you think deeper, act wiser, and live better..
 
