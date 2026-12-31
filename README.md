@@ -9,8 +9,8 @@ George Bernard Shaw
 >Yes I use emojis.
 
 ## Keep quiet more frequently. 
- * You'll often gain more knowledge when you stop trying to win discussions that were insignificant from the start
- * Silence preserves your energy and lets you redirect it to understanding the person..
+ * You'll often gain more knowledge when you stop trying to win discussions that were insignificant from the start..
+ * Silence preserves your energy and lets you redirect it to understanding the person in front of you.
 ## When someone has better ideas, collaborate with them.
  * Progress stems from closeness not competition.
  * By competing with those who can teach you, you hinder your own progress. 
@@ -18,10 +18,11 @@ George Bernard Shaw
 ## The family you create as an adult will influence your future more than you were born into.
   * Surround yourself with those who help you feel grounded, supported understood and capable.
   * Do be careful some will only tell you what you want to hear, you want your family to challenge you.
+  * Your loudest critics are often the people who care the most about you. 
 ## Many individuals adhere to rules without truly grasping them.
-  * Liberate yourself from this habit.
-  * Question why you believe in it, it will be easier to convince yourself why it's important afterwards..
-  * By doing this it will be easier to choose why you believe in something..
+  * Don't be like these people..
+  * Question why you believe in something, it will be easier to convince yourself why it's important afterwards.
+  * You will often steady yourself by doing so.
 ## Many people go through life aimlessly.
 * They wake up, follow their routines, and wish for life to sort itself out.
 * Don't be like them.. having direction is uncommon, being intentional is uncommon...
